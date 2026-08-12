@@ -1,10 +1,10 @@
-Intrusion Detection Using CNN-LSTM and RNN-LSTM
+## Intrusion Detection Using CNN-LSTM and RNN-LSTM
 
 This repository contains the source code for my master's thesis research on Intrusion Detection Systems (IDS) using deep learning models.
 
 The study compares CNN-LSTM and RNN-LSTM models for network intrusion detection and investigates the effect of Recursive Feature Elimination (RFE) on model performance and computational efficiency.
 
-📖 Research Overview
+## 📖 Research Overview
 
 The main objectives of this research are:
 
@@ -14,7 +14,7 @@ Compare models with and without Recursive Feature Elimination (RFE).
 Analyze the effect of feature selection on classification performance.
 Evaluate the models using the NSL-KDD dataset.
 
-🧪 Classification Tasks
+## 🧪 Classification Tasks
 Binary Classification
 
 The network traffic is classified into two categories:
@@ -31,7 +31,7 @@ Probe
 R2L
 U2R
 
-📂 Project Structure
+## 📂 Project Structure
 
 ```text
 thesis-intrusion-detection/
@@ -70,7 +70,7 @@ Model architecture
 Classification task
 Whether Recursive Feature Elimination (RFE) is applied
 
-📊 Dataset
+## 📊 Dataset
 
 This research uses the NSL-KDD dataset, an improved version of the KDD Cup 99 dataset for network intrusion detection research.
 
@@ -96,7 +96,7 @@ protocol_type
 service
 flag
 
-⚙️ Training Settings
+## ⚙️ Training Settings
 
 The main training parameters used in this research are:
 
@@ -113,13 +113,13 @@ Multi-Class Classification
 Output Activation : Softmax
 Loss Function     : Categorical Cross-Entropy
 
-Experimental Results
+## Experimental Results
 
 Experimental result files are not included in this repository.
 
 The complete experimental results, model comparisons, confusion matrices, performance analysis, and discussion are presented in the master's thesis.
 
-📚 Dataset Reference
+## 📚 Dataset Reference
 
 This project uses the NSL-KDD dataset.
 
@@ -129,13 +129,13 @@ M. Tavallaee, E. Bagheri, W. Lu, and A. A. Ghorbani,
 “A Detailed Analysis of the KDD CUP 99 Data Set,”
 2009 IEEE Symposium on Computational Intelligence for Security and Defense Applications, 2009.
 
-🎓 About This Project
+## 🎓 About This Project
 
 This repository was created as part of my master's thesis research in the field of cybersecurity and intrusion detection.
 
 The research focuses on comparing CNN-LSTM and RNN-LSTM models and investigating the effect of Recursive Feature Elimination on intrusion detection performance.
 
-⚠️ Note
+## ⚠️ Note
 
 This repository is intended for academic and research purposes.
 
