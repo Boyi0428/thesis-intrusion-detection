@@ -32,6 +32,8 @@ R2L
 U2R
 
 📂 Project Structure
+
+```text
 thesis-intrusion-detection/
 │
 ├── README.md
@@ -44,7 +46,6 @@ thesis-intrusion-detection/
 └── src/
     │
     ├── CNN-LSTM/
-    │   │
     │   ├── Binary/
     │   │   ├── cnn_lstm_binary.py
     │   │   └── cnn_lstm_binary_rfe.py
@@ -54,7 +55,6 @@ thesis-intrusion-detection/
     │       └── cnn_lstm_multi_rfe.py
     │
     └── RNN-LSTM/
-        │
         ├── Binary/
         │   ├── rnn_lstm_binary.py
         │   └── rnn_lstm_binary_rfe.py
@@ -62,6 +62,7 @@ thesis-intrusion-detection/
         └── Multi-Class/
             ├── rnn_lstm_multi.py
             └── rnn_lstm_multi_rfe.py
+```
 
 The source code is organized according to:
 
